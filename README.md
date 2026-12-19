@@ -40,4 +40,4 @@ Sekali bayar **Rp99.000** untuk 1 PC, tanpa langganan. Beli lisensi di [alanlab.
 
 ---
 
-Dibuat oleh Riswan, dengan cinta, di Penajam Paser Utara, Indonesia.
+made by Riswan, with love, in Penajam Paser Utara, Indonesia.
